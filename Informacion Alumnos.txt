@@ -1,0 +1,72 @@
+Nombre: Juanjo
+Preguntas correctas: 2
+Preguntas incorrectas: 1
+------------------------------
+Nombre: Lucas
+Preguntas correctas: 3
+Preguntas incorrectas: 0
+------------------------------
+Nombre: Luana
+Preguntas correctas: 2
+Preguntas incorrectas: 1
+------------------------------
+Nombre: Lucas
+Preguntas correctas: 2
+Preguntas incorrectas: 1
+------------------------------
+Nombre: Harol
+Preguntas correctas: 3
+Preguntas incorrectas: 0
+------------------------------
+Nombre: Daniel
+Preguntas correctas: 2
+Preguntas incorrectas: 1
+------------------------------
+Nombre: Kimverly
+Preguntas correctas: 2
+Preguntas incorrectas: 1
+------------------------------
+Nombre: silvana
+Preguntas correctas: 3
+Preguntas incorrectas: 0
+------------------------------
+Nombre: silvana
+Preguntas correctas: 2
+Preguntas incorrectas: 1
+------------------------------
+Nombre: silavana
+Preguntas correctas: 3
+Preguntas incorrectas: 0
+------------------------------
+Nombre: silvana
+Preguntas correctas: 2
+Preguntas incorrectas: 1
+------------------------------
+Nombre: latif
+Preguntas correctas: 1
+Preguntas incorrectas: 2
+------------------------------
+Nombre: kalil
+Preguntas correctas: 3
+Preguntas incorrectas: 0
+------------------------------
+Nombre: selena
+Preguntas correctas: 3
+Preguntas incorrectas: 0
+------------------------------
+Nombre: 
+Preguntas correctas: 0
+Preguntas incorrectas: 3
+------------------------------
+Nombre: 
+Preguntas correctas: 0
+Preguntas incorrectas: 3
+------------------------------
+Nombre: 
+Preguntas correctas: 0
+Preguntas incorrectas: 3
+------------------------------
+Nombre: 
+Preguntas correctas: 0
+Preguntas incorrectas: 3
+------------------------------
